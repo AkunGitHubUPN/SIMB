@@ -1,0 +1,26 @@
+{
+  "name": "farhanisty/vetran",
+  "description": "Php backend library",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Farhanisty\\Vetran\\": "src/"
+    },
+    "files": [
+      "src/functions.php"
+    ]
+  },
+  "authors": [
+    {
+      "name": "farhanisty",
+      "email": "farhannivtasija@gmail.com"
+    }
+  ],
+  "require-dev": {
+    "phpunit/phpunit": "^11.4"
+  },
+  "require": {
+    "vlucas/phpdotenv": "^5.6"
+  }
+}
